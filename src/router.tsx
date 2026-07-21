@@ -1,8 +1,9 @@
 import { createRootRoute, createRoute, createRouter } from '@tanstack/react-router'
-import { AboutPage, HomePage, NotFoundPage, RootLayout } from './App.tsx'
+import { AboutPage, HomePage, NotFoundPage } from './App.tsx'
+import { SiteLayout } from './components'
 
 const rootRoute = createRootRoute({
-  component: RootLayout,
+  component: SiteLayout,
   notFoundComponent: NotFoundPage,
 })
 
