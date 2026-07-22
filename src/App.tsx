@@ -10,7 +10,8 @@ export function HomePage() {
           </div>
           <h1 className="text-5xl font-black sm:text-6xl">Essen, meine Stadt.</h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg opacity-75">
-            Ein digitaler Ausgangspunkt für Orte, Geschichten und praktische Informationen aus Essen.
+            Ein digitaler Ausgangspunkt für Orte, Geschichten und praktische Informationen aus
+            Essen und Nordrhein-Westfalen.
           </p>
           <ButtonLink to="/about" className="mt-8">
             Projekt kennenlernen
@@ -28,8 +29,9 @@ export function AboutPage() {
         <div className="card-body">
           <h1 className="card-title text-3xl">Über das Projekt</h1>
           <p className="mt-3 leading-7 opacity-80">
-            Diese Anwendung wird zu einem übersichtlichen Stadtportal für Essen ausgebaut. Die
-            Produktziele und Leitplanken stehen in der SPEC.md im Projektstamm.
+            Diese Anwendung wird zu einem übersichtlichen Stadtportal für Essen und relevante
+            Themen aus Nordrhein-Westfalen ausgebaut. Inhalte außerhalb von NRW sind nicht Teil des
+            Projekts. Die Produktziele und Leitplanken stehen in der SPEC.md im Projektstamm.
           </p>
           <div className="card-actions mt-4">
             <ButtonLink to="/" variant="outline">
