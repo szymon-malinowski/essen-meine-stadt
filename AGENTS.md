@@ -1,38 +1,67 @@
 # AGENTS.md
 
-## Project purpose
+## Projektsprache
 
-Build “Essen – Meine Stadt,” a responsive and accessible city portal for Essen. Treat `SPEC.md` as the product baseline. Do not invent external facts, events, or municipal data; use clearly labeled placeholders until a trustworthy source is connected.
+- Arbeite und kommuniziere in diesem Projekt ausschließlich auf Deutsch.
+- Schreibe alle sichtbaren Inhalte, Rückmeldungen, Erklärungen, Kommentare und Projektdokumentationen auf Deutsch.
+- Verwende Englisch nur dort, wo es technisch erforderlich oder im Ökosystem üblich ist, beispielsweise für Code-Bezeichner, Bibliotheksnamen, Paketnamen, API-Felder und Dateinamen.
+- Führe keine Mehrsprachigkeit und keine englische Benutzeroberfläche ein, sofern die Projektvorgaben nicht ausdrücklich geändert werden.
 
-## Stack
+## Projektzweck
 
-- React 19 and TypeScript
-- Vite with the React Compiler
-- Tailwind CSS through `@tailwindcss/vite`
-- DaisyUI for reusable UI primitives
-- TanStack Router for client-side routing
+Entwickle „Essen – Meine Stadt“ als responsives und barrierearmes Stadtportal. Die Website enthält ausschließlich Informationen mit direktem Bezug zu Essen oder Nordrhein-Westfalen. `SPEC.md` bildet die verbindliche Produktgrundlage.
 
-## Working conventions
+Erfinde keine Fakten, Veranstaltungen, Adressen, Öffnungszeiten oder kommunalen Daten. Verwende klar gekennzeichnete Platzhalter, bis eine vertrauenswürdige Quelle angebunden ist. Reale Inhalte müssen eine nachvollziehbare Quelle besitzen.
 
-- Keep TypeScript strict and prefer small, focused components.
-- Use semantic HTML before adding ARIA attributes.
-- Use Tailwind utilities and DaisyUI theme tokens; avoid new global CSS unless it defines a genuine global rule.
-- Keep route definitions type-safe. Add new routes to the route tree in `src/router.tsx`, or migrate deliberately to TanStack file-based routing when the route count makes that worthwhile.
-- Write user-facing content in German unless the task says otherwise. Keep code identifiers and developer documentation in English.
-- Design mobile-first and verify the interface at narrow and wide viewport sizes.
-- Do not commit secrets, credentials, generated build output, or environment-specific files.
+## Technischer Stack
 
-## Commands
+- React 19 und TypeScript
+- Vite mit React Compiler
+- Tailwind CSS über `@tailwindcss/vite`
+- DaisyUI für wiederverwendbare UI-Bausteine
+- TanStack Router für die clientseitige Navigation
+- Atomic Design mit `atoms`, `molecules`, `organisms` und `templates`
 
-- `npm run dev` — start the local development server
-- `npm run build` — type-check and create a production build
-- `npm run lint` — run ESLint
-- `npm run preview` — preview the production build
+## Arbeitskonventionen
 
-## Validation
+- Halte TypeScript streng und bevorzuge kleine, klar abgegrenzte Komponenten.
+- Verwende semantisches HTML, bevor ARIA-Attribute ergänzt werden.
+- Nutze Tailwind-Hilfsklassen und DaisyUI-Theme-Tokens. Ergänze globales CSS nur für echte globale Regeln.
+- Verwende ausschließlich das helle DaisyUI-Theme.
+- Halte Routendefinitionen typsicher. Ergänze neue Routen im Routenbaum in `src/router.tsx`.
+- Ordne wiederverwendbare UI-Komponenten nach dem Atomic-Design-Muster unter `src/components` ein.
+- Gestalte mobile-first und prüfe die Oberfläche bei schmalen und breiten Ansichten.
+- Verändere keine fachfremden oder bereits vorhandenen Änderungen der Nutzerin oder des Nutzers.
+- Übertrage keine Geheimnisse, Zugangsdaten, erzeugten Build-Ausgaben oder umgebungsspezifischen Dateien in die Versionsverwaltung.
 
-Before handing off a change, run `npm run lint` and `npm run build`. For UI work, also inspect the affected screens in a browser and check keyboard navigation, responsive layout, empty/error states, and browser console errors.
+## Befehle
 
-## Documentation
+- `npm run dev` – lokalen Entwicklungsserver starten
+- `npm run build` – Typen prüfen und Produktions-Build erstellen
+- `npm run lint` – ESLint ausführen
+- `npm run preview` – Produktions-Build lokal anzeigen
 
-Update `SPEC.md` when product scope, requirements, or key technical decisions change. Update this file when development workflow or repository-wide conventions change.
+## Validierung
+
+Führe vor jeder Übergabe mindestens folgende Prüfungen aus:
+
+```bash
+npm run lint
+npm run build
+```
+
+Prüfe bei Änderungen an der Benutzeroberfläche außerdem:
+
+- Tastaturbedienung und sichtbaren Fokus
+- responsives Layout ab 320 Pixel Breite
+- semantische Überschriften und Seitenbereiche
+- Leer-, Lade- und Fehlerzustände, sofern relevant
+- Browserkonsole auf Fehler und Warnungen
+- ausschließlich deutsche sichtbare Inhalte
+- ausschließlich helles Theme
+
+## Dokumentation
+
+- Aktualisiere `SPEC.md`, wenn sich Produktumfang, Anforderungen oder wichtige technische Entscheidungen ändern.
+- Aktualisiere diese Datei, wenn sich der Entwicklungsablauf oder projektweite Konventionen ändern.
+- Dokumentiere externe Bild- und Datenquellen nachvollziehbar.

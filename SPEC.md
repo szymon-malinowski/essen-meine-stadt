@@ -1,77 +1,97 @@
-# Essen – Meine Stadt: Product Specification
+# Essen – Meine Stadt: Produktspezifikation
 
-## Product vision
+## Produktvision
 
-“Essen – Meine Stadt” is a responsive city portal that helps residents and visitors discover useful places, local stories, events, and practical information about Essen and its context within North Rhine-Westphalia (NRW) in one approachable interface.
+„Essen – Meine Stadt“ ist ein responsives und barrierearmes Stadtportal. Einwohnerinnen und Einwohner sowie Besucherinnen und Besucher finden dort nützliche Orte, lokale Geschichten, Veranstaltungen und praktische Informationen mit direktem Bezug zu Essen oder Nordrhein-Westfalen.
 
-## MVP goals
+## Ziele des MVP
 
-- Present a clear, welcoming overview of Essen.
-- Limit all editorial content to Essen and North Rhine-Westphalia.
-- Let users browse city content by topic and navigate to detail pages.
-- Provide useful content on mobile, tablet, and desktop.
-- Establish an accessible, maintainable foundation for later data integrations.
+- Eine klare und einladende Übersicht über Essen bieten.
+- Sämtliche redaktionellen Inhalte auf Essen und Nordrhein-Westfalen begrenzen.
+- Stadtinhalte nach Themen zugänglich machen und zu Detailseiten führen.
+- Nützliche Inhalte auf Mobilgeräten, Tablets und Desktop-Geräten bereitstellen.
+- Eine barrierearme und wartbare Grundlage für spätere Datenintegrationen schaffen.
 
-## Initial information architecture
+## Informationsarchitektur
 
-1. **Home:** introduction, featured content, and shortcuts to important topics.
-2. **Discover:** places and stories grouped by category.
-3. **Events:** upcoming local events with dates and locations.
-4. **Service:** practical city information and useful external links.
-5. **About:** purpose, editorial responsibility, and data sources.
+1. **Startseite:** Einführung, hervorgehobene Inhalte und Schnellzugriffe auf wichtige Themen.
+2. **Entdecken:** Orte und Geschichten, nach Kategorien gruppiert.
+3. **Veranstaltungen:** Kommende lokale Veranstaltungen mit Datum und Ort.
+4. **Service:** Praktische Stadtinformationen und nützliche externe Verweise.
+5. **Über das Projekt:** Zweck, redaktionelle Verantwortung und Datenquellen.
 
-Only Home and About are included in the initial technical scaffold. The remaining sections are planned product work.
+Im ersten technischen Grundgerüst sind nur die Startseite und „Über das Projekt“ enthalten. Die übrigen Bereiche sind als weitere Produktarbeit geplant.
 
-## Core user stories
+## Zentrale Nutzungsszenarien
 
-- As a resident, I can quickly find current local information.
-- As a visitor, I can discover notable places and activities.
-- As a mobile user, I can navigate and read all content without horizontal scrolling.
-- As a keyboard or assistive-technology user, I can understand and operate the interface.
+- Als Einwohnerin oder Einwohner kann ich aktuelle lokale Informationen schnell finden.
+- Als Besucherin oder Besucher kann ich sehenswerte Orte und Aktivitäten entdecken.
+- Als mobile Nutzerin oder mobiler Nutzer kann ich alle Inhalte ohne horizontales Scrollen aufrufen und lesen.
+- Als Person, die Tastatur oder assistive Technologien verwendet, kann ich die Oberfläche verstehen und bedienen.
 
-## Functional requirements
+## Inhaltliche Anforderungen
 
-- Client-side navigation must use TanStack Router.
-- User-facing content must be provided in German only.
-- Every place, story, event, service, and external link must relate directly to Essen or North Rhine-Westphalia.
-- Content about locations outside North Rhine-Westphalia is out of scope.
-- Every route must have a clear page heading and useful document content.
-- Unknown URLs must show a helpful not-found state with a path home.
-- Content models should accommodate a title, summary, category, location, image, source, and optional date range.
-- External claims and event information should identify their source and last-updated date once real data is introduced.
+- Alle sichtbaren Inhalte müssen ausschließlich auf Deutsch angeboten werden.
+- Mehrsprachigkeit und eine englische Benutzeroberfläche sind nicht vorgesehen.
+- Jeder Ort, jede Geschichte, jede Veranstaltung, jeder Service und jeder externe Verweis muss einen direkten Bezug zu Essen oder Nordrhein-Westfalen besitzen.
+- Inhalte über Orte außerhalb Nordrhein-Westfalens gehören nicht zum Projektumfang.
+- Fakten, Veranstaltungen, Adressen, Öffnungszeiten und kommunale Daten dürfen nicht erfunden werden.
+- Noch nicht verifizierte Inhalte müssen als Platzhalter gekennzeichnet sein.
+- Reale Aussagen und Veranstaltungsinformationen müssen eine nachvollziehbare Quelle und nach Möglichkeit das Datum der letzten Aktualisierung nennen.
+- Externe Bild- und Datenquellen müssen im Projekt dokumentiert werden.
 
-## Quality requirements
+## Funktionale Anforderungen
 
-- Use TypeScript with strict checking and avoid `any` unless justified.
-- Use Tailwind CSS utilities and DaisyUI components for the shared visual system.
-- Use the DaisyUI light theme exclusively; do not follow the operating-system dark-mode preference.
-- Meet WCAG 2.2 AA expectations: semantic landmarks, keyboard access, visible focus, sufficient contrast, and meaningful alternative text.
-- Keep primary pages usable from 320 px viewport width upward.
-- `npm run build` and `npm run lint` must pass before changes are considered complete.
+- Die clientseitige Navigation muss TanStack Router verwenden.
+- Jede Route muss eine klare Seitenüberschrift und sinnvolle Inhalte enthalten.
+- Unbekannte URLs müssen einen hilfreichen Nicht-gefunden-Zustand mit einem Weg zurück zur Startseite anzeigen.
+- Inhaltsmodelle sollen Titel, Zusammenfassung, Kategorie, Ort, Bild, Quelle und einen optionalen Zeitraum abbilden können.
 
-## Technical foundation
+## Anforderungen an Gestaltung und Barrierefreiheit
 
-- React 19 with the React Compiler
-- TypeScript and Vite
-- Tailwind CSS using the Vite plugin
-- DaisyUI
-- TanStack Router with a code-based, type-safe route tree
+- Die Oberfläche verwendet ausschließlich das helle DaisyUI-Theme und folgt nicht der Dunkelmodus-Einstellung des Betriebssystems.
+- Tailwind-CSS-Hilfsklassen und DaisyUI-Komponenten bilden das gemeinsame visuelle System.
+- Die Anforderungen der WCAG 2.2 AA sind einzuhalten: semantische Bereiche, Tastaturbedienung, sichtbarer Fokus, ausreichender Kontrast und aussagekräftige Alternativtexte.
+- Die wichtigsten Seiten müssen ab einer Ansichtsbreite von 320 Pixeln ohne horizontales Scrollen nutzbar sein.
+- Die Oberfläche wird mobile-first gestaltet und zusätzlich in breiten Ansichten geprüft.
 
-## Out of scope for the scaffold
+## Technische Grundlage
 
-- Authentication or user accounts
-- A content-management system or database
-- Live event, map, weather, or municipal API integrations
-- User-generated content and moderation
-- Production analytics, deployment, or localization
+- React 19 mit React Compiler
+- TypeScript mit strenger Typprüfung
+- Vite
+- Tailwind CSS über das Vite-Plug-in
+- DaisyUI mit ausschließlich hellem Theme
+- TanStack Router mit einem codebasierten und typsicheren Routenbaum
+- Atomic Design mit den Ebenen `atoms`, `molecules`, `organisms` und `templates` unter `src/components`
 
-## Open product decisions
+## Nicht Bestandteil des Grundgerüsts
 
-- Primary audience priority: residents, visitors, or both equally
-- Editorial ownership and approved data sources
-- Whether maps, saved places, search, and personalization belong in the MVP
-- Hosting, analytics, privacy, and cookie-consent requirements
+- Inhalte ohne direkten Bezug zu Essen oder Nordrhein-Westfalen
+- Mehrsprachigkeit oder englische Benutzeroberfläche
+- Dunkles Theme oder automatischer Theme-Wechsel
+- Authentifizierung oder Benutzerkonten
+- Inhaltsverwaltungssystem oder Datenbank
+- Live-Anbindungen für Veranstaltungen, Karten, Wetter oder kommunale Daten
+- Von Nutzenden erstellte Inhalte und deren Moderation
+- Produktivanalysen und Bereitstellung
 
-## Definition of done for a feature
+## Offene Produktentscheidungen
 
-A feature has typed implementation, responsive and accessible states, loading/empty/error states where relevant, appropriate tests, updated documentation, and passing build and lint checks.
+- Vorrangige Zielgruppe: Einheimische, Gäste oder beide gleichermaßen
+- Redaktionelle Verantwortung und freigegebene Datenquellen
+- Karten, gespeicherte Orte, Suche und Personalisierung im MVP
+- Hosting, Analyse, Datenschutz und Einwilligung zu Cookies
+
+## Definition einer abgeschlossenen Funktion
+
+Eine Funktion gilt als abgeschlossen, wenn sie:
+
+- vollständig typisiert ist,
+- ausschließlich deutsche und regional passende Inhalte verwendet,
+- responsive und barrierearme Zustände besitzt,
+- gegebenenfalls Lade-, Leer- und Fehlerzustände abbildet,
+- angemessene Tests oder Prüfungen erhalten hat,
+- die betroffene Dokumentation aktualisiert,
+- keine Fehler oder Warnungen in der Browserkonsole erzeugt und
+- `npm run lint` sowie `npm run build` erfolgreich durchläuft.
