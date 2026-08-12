@@ -20,7 +20,7 @@
 4. **Service:** Praktische Stadtinformationen und nützliche externe Verweise.
 5. **Über das Projekt:** Zweck, redaktionelle Verantwortung und Datenquellen.
 
-Im ersten technischen Grundgerüst sind nur die Startseite und „Über das Projekt“ enthalten. Die übrigen Bereiche sind als weitere Produktarbeit geplant.
+Im aktuellen technischen Stand sind alle fünf Hauptbereiche als eigenständige Routen angelegt. Inhalte ohne freigegebene Quelle werden dort als redaktionelle Platzhalter oder als verständlicher Leerzustand dargestellt.
 
 ## Zentrale Nutzungsszenarien
 
@@ -64,6 +64,12 @@ Im ersten technischen Grundgerüst sind nur die Startseite und „Über das Proj
 - DaisyUI mit ausschließlich hellem Theme
 - TanStack Router mit einem codebasierten und typsicheren Routenbaum
 - Atomic Design mit den Ebenen `atoms`, `molecules`, `organisms` und `templates` unter `src/components`
+
+## Bildquellen
+
+- Die Motive im Bereich „Entdecken“ sind mit OpenAI ImageGen erzeugte KI-Symbolbilder.
+- Sie dienen der visuellen Gestaltung und sind keine dokumentarischen Nachweise konkreter Orte, Gebäudezustände oder aktueller Situationen.
+- Die Dateien liegen unter `public/images/entdecken` und werden in den Alternativtexten als KI-generiert gekennzeichnet.
 
 ## Nicht Bestandteil des Grundgerüsts
 
