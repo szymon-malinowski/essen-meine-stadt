@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Stilisiertes Essener Wappen</title>
+  <defs>
+    <clipPath id="left-shield">
+      <path d="M4 21h28v22c0 9-8 15-14 18C12 58 4 52 4 43Z" />
+    </clipPath>
+    <clipPath id="right-shield">
+      <path d="M32 21h28v22c0 9-8 15-14 18-6-3-14-9-14-18Z" />
+    </clipPath>
+  </defs>
+
+  <path fill="#f5c518" stroke="#171717" stroke-width="3" stroke-linejoin="round"
+    d="M13 18V8h7v5h8V5h8v8h8V8h7v10H13Z" />
+  <path fill="#f5c518" stroke="#171717" stroke-width="3" stroke-linejoin="round"
+    d="M4 21h28v22c0 9-8 15-14 18C12 58 4 52 4 43Zm28 0h28v22c0 9-8 15-14 18-6-3-14-9-14-18Z" />
+  <rect x="4" y="21" width="28" height="40" fill="#f5c518" clip-path="url(#left-shield)" />
+  <rect x="32" y="21" width="28" height="40" fill="#0756c7" clip-path="url(#right-shield)" />
+
+  <g fill="#171717" transform="translate(18 39)">
+    <path d="M0-10 4-5l7-2-4 7 5 4-8 1-1 9-3-6-3 6-1-9-8-1 5-4-4-7 7 2Z" />
+    <path d="M-2-8-8-13l2 7m8-2 8-5-2 7" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" />
+    <circle cx="-3" cy="-9" r="2.5" />
+    <circle cx="3" cy="-9" r="2.5" />
+  </g>
+
+  <g transform="rotate(-43 46 40)" stroke="#171717" stroke-linejoin="round">
+    <path fill="#fff" stroke-width="3" d="M44 22h4l-1 26h-2Z" />
+    <path fill="#f5c518" stroke-width="3" d="M40 46h12v4H40Z" />
+    <path fill="#f5c518" stroke-width="3" d="M44 49h4v9h-4Z" />
+    <circle cx="46" cy="59" r="3" fill="#f5c518" stroke-width="3" />
+  </g>
+
+  <path fill="none" stroke="#171717" stroke-width="3" stroke-linejoin="round"
+    d="M4 21h28v22c0 9-8 15-14 18C12 58 4 52 4 43Zm28 0h28v22c0 9-8 15-14 18-6-3-14-9-14-18Z" />
+</svg>
