@@ -59,6 +59,7 @@ Prüfe bei Änderungen an der Benutzeroberfläche außerdem:
 - Browserkonsole auf Fehler und Warnungen
 - ausschließlich deutsche sichtbare Inhalte
 - ausschließlich helles Theme
+- ausschließlich KI Bilder und favicon
 
 ## Dokumentation
 
